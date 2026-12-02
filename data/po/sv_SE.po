@@ -8,22 +8,22 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-22 11:31+0200\n"
-"PO-Revision-Date: 2026-07-06 07:06+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 15:51+0000\n"
+"Last-Translator: Jonatan Nyberg <nickwick@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/minigalaxy/"
 "minigalaxy/sv/>\n"
 "Language: sv_SE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. A short description of what Minigalaxy is
 #: minigalaxy/ui/data/about.ui:10
 msgctxt "short_description"
 msgid "A simple GOG client for Linux"
-msgstr "En simpel GOG-klient för Linux"
+msgstr "En enkel GOG-klient för Linux"
 
 #. Opens about dialog
 #: minigalaxy/ui/about.py:11 minigalaxy/ui/data/application.ui:64
@@ -33,32 +33,32 @@ msgstr "Om"
 #: minigalaxy/ui/data/download_list.ui:109
 msgctxt "download_group"
 msgid "Active Downloads:"
-msgstr ""
+msgstr "Pågående hämtningar:"
 
 #: minigalaxy/ui/data/properties.ui:269 minigalaxy/ui/data/properties.ui:281
 msgid "Added at the end of the command used to launch the game"
-msgstr "Läggs till vid slutet av kommandot som används för att starta spelet"
+msgstr "Läggs till sist i kommandot som startar spelet"
 
 #: minigalaxy/ui/data/properties.ui:243 minigalaxy/ui/data/properties.ui:255
 msgid "Added in front of the command used to launch the game"
-msgstr "Läggs till vid början av kommandot som används för att starta spelet"
+msgstr "Läggs till före kommandot som startar spelet"
 
 #: minigalaxy/ui/data/categoryfilters.ui:72
 msgid "Apply"
-msgstr ""
+msgstr "Verkställ"
 
 #: minigalaxy/ui/library_entry.py:153
 msgid "Are you sure you want to cancel downloading {}?"
-msgstr "Är du säker på att du vill avbryta nedladdningen av {}?"
+msgstr "Vill du avbryta hämtningen av {}?"
 
 #: minigalaxy/ui/window.py:128
 msgid "Are you sure you want to log out of GOG?"
-msgstr "Är du säker på att du vill logga ut från GOG?"
+msgstr "Vill du logga ut från GOG?"
 
 #: minigalaxy/ui/library_entry.py:186
 #, python-format
 msgid "Are you sure you want to uninstall %s?"
-msgstr "Är du säker på att du vill avinstallera %s?"
+msgstr "Vill du avinstallera %s?"
 
 #: minigalaxy/constants.py:4 minigalaxy/constants.py:53
 msgid "Brazilian Portuguese"
@@ -72,12 +72,12 @@ msgstr "Avbryt"
 
 #: minigalaxy/ui/categoryfilters.py:26
 msgid "Category Filters"
-msgstr ""
+msgstr "Kategorifilter"
 
 #. Tooltip for category filter button
 #: minigalaxy/ui/data/application.ui:144
 msgid "Category filters"
-msgstr ""
+msgstr "Kategorifilter"
 
 #: minigalaxy/ui/data/download_list.ui:56
 msgctxt "download_configuration"
@@ -85,14 +85,16 @@ msgid ""
 "Change how many parallel downloads are allowed.\n"
 "Range is 1-8."
 msgstr ""
+"Välj hur många hämtningar som får pågå samtidigt.\n"
+"Du kan välja mellan 1 och 8."
 
 #: minigalaxy/ui/data/properties.ui:108 minigalaxy/ui/data/properties.ui:120
 msgid "Check for game updates in the background"
-msgstr ""
+msgstr "Sök efter speluppdateringar i bakgrunden"
 
 #: minigalaxy/ui/data/properties.ui:107
 msgid "Check for updates:"
-msgstr ""
+msgstr "Sök efter uppdateringar:"
 
 #: minigalaxy/constants.py:5
 msgid "Chinese"
@@ -100,34 +102,31 @@ msgstr "Kinesiska"
 
 #: minigalaxy/ui/chooselauchoption.py:14
 msgid "Choose Launch Option"
-msgstr ""
+msgstr "Välj startalternativ"
 
 #: minigalaxy/ui/data/properties.ui:268
 msgid "Command flags:"
-msgstr "Kommandoflaggor:"
+msgstr "Kommandoradsargument:"
 
 #: minigalaxy/ui/information.py:86
-#, fuzzy
 msgid "Couldn't open GOG Database page"
-msgstr "Kunde inte öppna butikssidan"
+msgstr "Det gick inte att öppna sidan på GOG Database"
 
 #: minigalaxy/ui/information.py:96
-#, fuzzy
 msgid "Couldn't open PCGamingWiki page"
-msgstr "Kunde inte öppna butikssidan"
+msgstr "Det gick inte att öppna sidan på PCGamingWiki"
 
 #: minigalaxy/ui/information.py:76
-#, fuzzy
 msgid "Couldn't open forum page"
-msgstr "Kunde inte öppna butikssidan"
+msgstr "Det gick inte att öppna forumsidan"
 
 #: minigalaxy/ui/information.py:66
 msgid "Couldn't open store page"
-msgstr "Kunde inte öppna butikssidan"
+msgstr "Det gick inte att öppna butikssidan"
 
 #: minigalaxy/ui/information.py:56
 msgid "Couldn't open support page"
-msgstr "Kunde inte öppna supportsidan"
+msgstr "Det gick inte att öppna supportsidan"
 
 #. Has to end with ": "
 #: minigalaxy/ui/data/preferences.ui:297
@@ -137,11 +136,11 @@ msgstr "Skapa menygenvägar: "
 
 #: minigalaxy/constants.py:54
 msgid "Czech"
-msgstr ""
+msgstr "Tjeckiska"
 
 #: minigalaxy/ui/data/gametilelist.ui:51 minigalaxy/ui/data/gametile.ui:66
 msgid "DLC"
-msgstr "Nedladdningsbart innehåll"
+msgstr "Speltillägg"
 
 #: minigalaxy/constants.py:6
 msgid "Danish"
@@ -150,40 +149,39 @@ msgstr "Danska"
 #. Tooltip of icon button to delete a downloaded file
 #: minigalaxy/ui/download_list.py:330
 msgid "Delete file"
-msgstr ""
+msgstr "Radera filen"
 
 #: minigalaxy/ui/data/download_list.ui:202
 msgctxt "download_group"
 msgid "Done:"
-msgstr ""
+msgstr "Avslutade:"
 
 #: minigalaxy/ui/library_entry.py:658
 msgid "Download"
-msgstr "Ladda ner"
+msgstr "Hämta"
 
 #: minigalaxy/ui/library_entry.py:658
-#, fuzzy
 msgid "Download and install the game"
-msgstr "Visa endast installerade spel"
+msgstr "Hämta och installera spelet"
 
 #: minigalaxy/ui/library_entry.py:226 minigalaxy/ui/library_entry.py:299
 #: minigalaxy/ui/library_entry.py:328
 msgid "Download error"
-msgstr "Nedladdningsfel"
+msgstr "Hämtningsfel"
 
 #: minigalaxy/ui/library_entry.py:682
 msgid "Downloading…"
-msgstr "Laddar ner…"
+msgstr "Hämtar …"
 
 #: minigalaxy/ui/data/download_list.ui:201
 msgctxt "download_group"
 msgid "Downloads that completed, failed or were stopped."
-msgstr ""
+msgstr "Hämtningar som har slutförts, misslyckats eller stoppats."
 
 #: minigalaxy/ui/data/download_list.ui:139
 msgctxt "download_group"
 msgid "Downloads waiting for a free worker slot."
-msgstr ""
+msgstr "Hämtningar som väntar på att få starta."
 
 #: minigalaxy/constants.py:7 minigalaxy/constants.py:55
 msgid "Dutch"
@@ -194,12 +192,16 @@ msgid ""
 "Enables GameMode, a daemon and library combo that allows games to request a "
 "set of optimisations be temporarily applied to the host OS"
 msgstr ""
+"Aktiverar GameMode, en bakgrundstjänst med ett tillhörande bibliotek som "
+"låter spel begära tillfälliga prestandaoptimeringar i operativsystemet."
 
 #: minigalaxy/ui/data/properties.ui:216 minigalaxy/ui/data/properties.ui:228
 msgid ""
 "Enables MangoHud, an overlay for performance monitoring and benchmarking "
 "using Vulcan and OpenGL"
 msgstr ""
+"Aktiverar MangoHud, ett överlägg för prestandaövervakning och "
+"prestandatester i spel som använder Vulkan eller OpenGL."
 
 #: minigalaxy/constants.py:8 minigalaxy/constants.py:56
 msgid "English"
@@ -210,27 +212,29 @@ msgid ""
 "Failed to change program language. Make sure locale is generated on your "
 "system."
 msgstr ""
+"Det gick inte att byta språk i programmet. Kontrollera att rätt "
+"språkinställning (locale) har genererats på systemet."
 
 #: minigalaxy/ui/library_entry.py:420
 msgid "Failed to install {}"
-msgstr "Misslyckades att installera {}"
+msgstr "Det gick inte att installera {}"
 
 #: minigalaxy/ui/library.py:224
 msgid "Failed to retrieve library"
-msgstr "Misslyckades att hämta bibliotek"
+msgstr "Det gick inte att hämta spelbiblioteket"
 
 #: minigalaxy/launcher.py:65 minigalaxy/ui/library_entry.py:126
 msgid "Failed to start {}:"
-msgstr "Misslyckades att starta {}:"
+msgstr "Det gick inte att starta {}:"
 
 #: minigalaxy/ui/data/download_list.ui:108
 msgctxt "download_group"
 msgid "Files being actively downloaded."
-msgstr ""
+msgstr "Filer som hämtas just nu."
 
 #: minigalaxy/ui/library_entry.py:363
 msgid "Finished downloading and installing {}"
-msgstr ""
+msgstr "{} har hämtats och installerats"
 
 #: minigalaxy/constants.py:9 minigalaxy/constants.py:57
 msgid "Finnish"
@@ -238,16 +242,15 @@ msgstr "Finska"
 
 #: minigalaxy/ui/data/information.ui:89
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: minigalaxy/constants.py:10 minigalaxy/constants.py:58
 msgid "French"
 msgstr "Franska"
 
 #: minigalaxy/ui/properties.py:86
-#, fuzzy
 msgid "GameMode wasn't found. Using GameMode cannot be enabled."
-msgstr "Wine kunde inte hittas. Visning av Windowsspel kan inte slås på."
+msgstr "GameMode hittades inte och kan därför inte aktiveras."
 
 #: minigalaxy/ui/information.py:142
 msgid "Genre"
@@ -261,23 +264,23 @@ msgstr "Tyska"
 #: minigalaxy/ui/data/about.ui:12
 msgctxt "github_page_link"
 msgid "GitHub page"
-msgstr "GitHub sida"
+msgstr "GitHub-sida"
 
 #: minigalaxy/constants.py:73
 msgid "Greek"
-msgstr ""
+msgstr "Grekiska"
 
 #: minigalaxy/constants.py:78
 msgid "Grid"
-msgstr ""
+msgstr "Rutnät"
 
 #: minigalaxy/ui/data/properties.ui:161
 msgid "Hide game:"
-msgstr "Göm spel:"
+msgstr "Dölj spelet:"
 
 #: minigalaxy/ui/data/properties.ui:162 minigalaxy/ui/data/properties.ui:174
 msgid "Hides the game from the games list"
-msgstr ""
+msgstr "Döljer spelet i spellistan"
 
 #: minigalaxy/constants.py:12
 msgid "Hungarian"
@@ -285,24 +288,23 @@ msgstr "Ungerska"
 
 #: minigalaxy/ui/library_entry.py:677
 msgid "In queue…"
-msgstr "I kö…"
+msgstr "I kö …"
 
 #: minigalaxy/ui/data/gametilelist.ui:96 minigalaxy/ui/data/gametile.ui:96
 msgid "Information"
-msgstr ""
+msgstr "Information"
 
 #: minigalaxy/ui/information.py:30
 msgid "Information about {}"
-msgstr ""
+msgstr "Information om {}"
 
 #: minigalaxy/ui/library_entry.py:668
 msgid "Install"
 msgstr "Installera"
 
 #: minigalaxy/ui/library_entry.py:668
-#, fuzzy
 msgid "Install the game"
-msgstr "Installerade"
+msgstr "Installera spelet"
 
 #. The place directory in which games are installed. Has to end with ": "
 #: minigalaxy/ui/data/preferences.ui:228
@@ -318,7 +320,7 @@ msgstr "Installerade"
 
 #: minigalaxy/ui/library_entry.py:687
 msgid "Installing…"
-msgstr "Installerar…"
+msgstr "Installerar …"
 
 #: minigalaxy/constants.py:13 minigalaxy/constants.py:60
 msgid "Italian"
@@ -333,14 +335,14 @@ msgid ""
 "Keep installers after downloading a game.\n"
 "Installers are stored in: {}"
 msgstr ""
-"Behåll installationsprogram efter spel är nedladdade.\n"
-"Installationsprogram sparas i: {}"
+"Behåll installationsfilerna när ett spel har hämtats.\n"
+"Filerna sparas i: {}"
 
 #. Whether installer files are kept after download. Has to end with ": "
 #: minigalaxy/ui/data/preferences.ui:241
 msgctxt "keep_installer"
 msgid "Keep installers: "
-msgstr "Behåll installationsprogram: "
+msgstr "Behåll installationsfiler: "
 
 #: minigalaxy/constants.py:15
 msgid "Korean"
@@ -354,19 +356,19 @@ msgstr "Språk: "
 
 #: minigalaxy/ui/data/chooselaunchoption.ui:33
 msgid "Launch"
-msgstr ""
+msgstr "Starta"
 
 #: minigalaxy/ui/library_entry.py:695
 msgid "Launch the game"
-msgstr ""
+msgstr "Starta spelet"
 
 #: minigalaxy/constants.py:85
 msgid "Linux only"
-msgstr ""
+msgstr "Endast Linux"
 
 #: minigalaxy/constants.py:79
 msgid "List"
-msgstr ""
+msgstr "Lista"
 
 #: minigalaxy/ui/login.py:18 minigalaxy/ui/login.py:43
 msgid "Login"
@@ -382,28 +384,27 @@ msgstr "Logga ut"
 #: minigalaxy/ui/data/application.ui:201
 msgctxt "game_download_management"
 msgid "Manage downloads"
-msgstr ""
+msgstr "Hantera hämtningar"
 
 #. Klick on button will open file explorer to manage downloaded installers
 #: minigalaxy/ui/data/download_list.ui:259
 msgctxt "game_download_management"
 msgid "Manage installers"
-msgstr ""
+msgstr "Öppna mappen med installationsfiler"
 
 #: minigalaxy/ui/properties.py:91
-#, fuzzy
 msgid "MangoHud wasn't found. Using MangoHud cannot be enabled."
-msgstr "Wine kunde inte hittas. Visning av Windowsspel kan inte slås på."
+msgstr "MangoHud hittades inte och kan därför inte aktiveras."
 
 #. Label for configuration option
 #: minigalaxy/ui/data/download_list.ui:43
 msgctxt "download_configuration"
 msgid "Max. active downloads:"
-msgstr ""
+msgstr "Högsta antal samtidiga hämtningar:"
 
 #: minigalaxy/launcher.py:273
 msgid "No executable {} was found in {}"
-msgstr ""
+msgstr "Den körbara filen {} hittades inte i {}"
 
 #: minigalaxy/constants.py:16
 msgid "Norwegian"
@@ -411,45 +412,46 @@ msgstr "Norska"
 
 #: minigalaxy/constants.py:61
 msgid "Norwegian Bokmål"
-msgstr "Bokmål"
+msgstr "Norska (bokmål)"
 
 #: minigalaxy/constants.py:62
 msgid "Norwegian Nynorsk"
-msgstr "Nynorska"
+msgstr "Norska (nynorska)"
 
 #: minigalaxy/ui/library_entry.py:330
 msgid ""
 "Not enough disk space to install game:\n"
 "{}"
 msgstr ""
+"Det finns inte tillräckligt med diskutrymme för att installera spelet:\n"
+"{}"
 
 #: minigalaxy/installer.py:187
 msgid "Not enough space to extract game. Required: {} Available: {}"
 msgstr ""
-"Det finns inte tillräckligt mycket utrymme för att packa upp spelet. Behövs: "
-"{} Tillgängligt: {}"
+"Det finns inte tillräckligt med utrymme för att packa upp spelet. Det krävs "
+"{} byte och det finns {} byte ledigt."
 
 #: minigalaxy/ui/data/information.ui:165 minigalaxy/ui/data/properties.ui:369
-#, fuzzy
 msgid "OK"
 msgstr "OK"
 
 #: minigalaxy/ui/data/properties.ui:51
 msgid "Open Regedit for this game"
-msgstr ""
+msgstr "Öppna Regedit för det här spelet"
 
 #: minigalaxy/ui/data/properties.ui:65
 msgid "Open Winecfg for this game"
-msgstr ""
+msgstr "Öppna Winecfg för det här spelet"
 
 #: minigalaxy/ui/data/properties.ui:93
 msgid "Open Winetricks for this game"
-msgstr ""
+msgstr "Öppna Winetricks för det här spelet"
 
 #: minigalaxy/ui/data/download_list.ui:233
 msgctxt "game_download_management"
 msgid "Open file manager at location where installers are saved"
-msgstr ""
+msgstr "Öppna filhanteraren i mappen där installationsfilerna sparas"
 
 #: minigalaxy/ui/data/properties.ui:76
 msgid "Open files"
@@ -457,37 +459,37 @@ msgstr "Öppna filer"
 
 #: minigalaxy/ui/data/properties.ui:79
 msgid "Open game install folder"
-msgstr ""
+msgstr "Öppna spelets installationsmapp"
 
 #. Tooltip for header menu button
 #: minigalaxy/ui/data/application.ui:122
 msgctxt "menu"
 msgid "Options menu"
-msgstr ""
+msgstr "Alternativmeny"
 
 #. Tooltip of icon button to pause a download
 #: minigalaxy/ui/download_list.py:321
 msgid "Pause"
-msgstr ""
+msgstr "Pausa"
 
 #: minigalaxy/ui/data/download_list.ui:170
 msgctxt "download_group"
 msgid "Paused downlods will not automatically resume."
-msgstr ""
+msgstr "Pausade hämtningar återupptas inte automatiskt."
 
 #: minigalaxy/ui/data/download_list.ui:171
 msgctxt "download_group"
 msgid "Paused:"
-msgstr ""
+msgstr "Pausade:"
 
 #: minigalaxy/ui/data/download_list.ui:140
 msgctxt "download_group"
 msgid "Pending:"
-msgstr ""
+msgstr "I kö:"
 
 #: minigalaxy/ui/data/preferences.ui:311
 msgid "Platform support:"
-msgstr ""
+msgstr "Plattformsstöd:"
 
 #: minigalaxy/ui/library_entry.py:695 minigalaxy/ui/library_entry.py:714
 msgid "Play"
@@ -497,7 +499,7 @@ msgstr "Spela"
 #: minigalaxy/ui/information.py:77 minigalaxy/ui/information.py:87
 #: minigalaxy/ui/information.py:97
 msgid "Please check your internet connection"
-msgstr "Var god kontrollera din internetanslutning"
+msgstr "Kontrollera internetanslutningen"
 
 #: minigalaxy/constants.py:17 minigalaxy/constants.py:63
 msgid "Polish"
@@ -509,7 +511,7 @@ msgstr "Portugisiska"
 
 #: minigalaxy/constants.py:86
 msgid "Prefer Linux"
-msgstr ""
+msgstr "Föredra Linux"
 
 #: minigalaxy/ui/preferences.py:33
 msgid "Preferences"
@@ -525,7 +527,7 @@ msgstr "Inställningar"
 #: minigalaxy/ui/data/preferences.ui:200
 msgctxt "preferred_game_language"
 msgid "Preferred game language: "
-msgstr "Föredraget språk: "
+msgstr "Föredraget spelspråk: "
 
 #: minigalaxy/ui/data/gametilelist.ui:111 minigalaxy/ui/data/gametile.ui:111
 msgid "Properties"
@@ -548,33 +550,33 @@ msgstr "Regedit"
 #. Tooltip of icon button which removes a download from the ui list of downloads
 #: minigalaxy/ui/download_list.py:333
 msgid "Remove from list"
-msgstr ""
+msgstr "Ta bort från listan"
 
 #: minigalaxy/ui/data/categoryfilters.ui:44
 msgid "Reset"
-msgstr ""
+msgstr "Återställ"
 
 #: minigalaxy/ui/data/properties.ui:294
 msgid "Reset the wine executable for this game"
-msgstr ""
+msgstr "Återställ valet av Wine för det här spelet till systemets standard"
 
 #: minigalaxy/ui/data/properties.ui:291
 msgid "Reset wine executable"
-msgstr ""
+msgstr "Använd systemets Wine"
 
 #. Tooltip of icon button for download (re)start
 #: minigalaxy/ui/download_list.py:318
 msgid "Resume"
-msgstr ""
+msgstr "Återuppta"
 
 #. Tooltip of icon button to retry a failed or canceled download
 #: minigalaxy/ui/download_list.py:324
 msgid "Retry"
-msgstr ""
+msgstr "Försök igen"
 
 #: minigalaxy/constants.py:23 minigalaxy/constants.py:74
 msgid "Romanian"
-msgstr ""
+msgstr "Rumänska"
 
 #: minigalaxy/constants.py:19 minigalaxy/constants.py:65
 msgid "Russian"
@@ -588,32 +590,31 @@ msgstr "Spara"
 
 #. Tooltip for search field
 #: minigalaxy/ui/data/application.ui:185
-#, fuzzy
 msgctxt "search"
 msgid "Search games list"
-msgstr "Uppdatera spellistan"
+msgstr "Sök i spellistan"
 
 #: minigalaxy/ui/data/properties.ui:309 minigalaxy/ui/data/properties.ui:322
 msgid "Set Wine executable"
-msgstr ""
+msgstr "Välj körbar fil för Wine"
 
 #: minigalaxy/ui/data/properties.ui:134
 msgid "Show FPS in game:"
-msgstr "Visa bilder per sekund (FPS) i spel:"
+msgstr "Visa FPS i spelet:"
 
 #: minigalaxy/ui/data/properties.ui:135 minigalaxy/ui/data/properties.ui:147
 msgid "Show an FPS (frames per second) counter overlaid in the game"
-msgstr ""
+msgstr "Visar hur många bilder per sekund spelet återger"
 
 #: minigalaxy/ui/data/gametilelist.ui:192 minigalaxy/ui/data/gametile.ui:254
 msgid "Show game options menu"
-msgstr ""
+msgstr "Visa spelets alternativmeny"
 
 #. Has to end with ": "
 #: minigalaxy/ui/data/preferences.ui:283
 msgctxt "show_hidden_games"
 msgid "Show hidden games: "
-msgstr "Visa gömda spel: "
+msgstr "Visa dolda spel: "
 
 #. Tooltip for the switch which allows only showing installed games or all games
 #: minigalaxy/ui/data/application.ui:164
@@ -630,20 +631,19 @@ msgid "Spanish"
 msgstr "Spanska"
 
 #: minigalaxy/constants.py:68
-#, fuzzy
 msgid "Spanish (Spain)"
-msgstr "Spanska"
+msgstr "Spanska (Spanien)"
 
 #. Whether the user will stay logged in after closing Minigalaxy. Has to end with ": "
 #: minigalaxy/ui/data/preferences.ui:255
 msgctxt "stay_logged_in"
 msgid "Stay logged in:"
-msgstr "Håll mig inloggad:"
+msgstr "Fortsätt vara inloggad:"
 
 #. Tooltip of icon button to stop an active or queued download
 #: minigalaxy/ui/download_list.py:327
 msgid "Stop"
-msgstr ""
+msgstr "Stoppa"
 
 #: minigalaxy/ui/data/information.ui:76
 msgid "Store"
@@ -659,48 +659,47 @@ msgstr "Svenska"
 
 #: minigalaxy/constants.py:52
 msgid "System default"
-msgstr "Standardvärde för systemet"
+msgstr "Systemets standardval"
 
 #: minigalaxy/installer.py:217
 msgid "The installation of {} failed. Please try again."
-msgstr "Installationen av {} misslyckades. Var god försök igen."
+msgstr "Det gick inte att installera {}. Försök igen."
 
 #: minigalaxy/minigalaxy.py:50
 msgid "The installation of {} will continue in the background"
-msgstr ""
+msgstr "Installationen av {} fortsätter i bakgrunden"
 
 #: minigalaxy/ui/data/preferences.ui:197
 msgctxt "preferred_game_language_tooltip"
 msgid "The preferred language for downloading games in"
-msgstr "Det föredragna språket att ladda ner spel i"
+msgstr "Det språk som i första hand väljs när du hämtar spel"
 
 #: minigalaxy/ui/data/preferences.ui:183
 msgctxt "language_tooltip"
 msgid "The preferred language on Minigalaxy start"
-msgstr "Det föredragna språket vid uppstart av Minigalaxy"
+msgstr "Det språk som Minigalaxy använder vid start"
 
 #: minigalaxy/ui/data/preferences.ui:211
-#, fuzzy
 msgctxt "view_tooltip"
 msgid "The preferred view of game library"
-msgstr "Det föredragna språket vid uppstart av Minigalaxy"
+msgstr "Hur spelbiblioteket visas som standard"
 
 #: minigalaxy/ui/library_entry.py:227
 msgid ""
 "There was an error when trying to fetch the download link!\n"
 "{}"
 msgstr ""
-"Ett fel uppstod när ledladdningslänken hämtades\n"
+"Det gick inte att hämta nedladdningslänken.\n"
 "{}"
 
 #: minigalaxy/ui/preferences.py:161
 msgid "There was an error while saving preferences."
-msgstr ""
+msgstr "Det gick inte att spara inställningarna."
 
 #: minigalaxy/ui/data/preferences.ui:225
 msgctxt "install_path_tooltip"
 msgid "This is where games will be installed"
-msgstr "Detta är var spel kommer installeras"
+msgstr "Mappen där spelen installeras"
 
 #: minigalaxy/constants.py:70
 msgid "Traditional Chinese"
@@ -715,9 +714,8 @@ msgid "Ukrainian"
 msgstr "Ukrainska"
 
 #: minigalaxy/installer.py:119
-#, fuzzy
 msgid "Unhandled error."
-msgstr "Nedladdningsfel"
+msgstr "Ett ohanterat fel inträffade."
 
 #: minigalaxy/ui/data/gametilelist.ui:81 minigalaxy/ui/data/gametile.ui:81
 msgid "Uninstall"
@@ -725,11 +723,11 @@ msgstr "Avinstallera"
 
 #: minigalaxy/ui/library_entry.py:704
 msgid "Uninstalling…"
-msgstr "Avinstallerar…"
+msgstr "Avinstallerar …"
 
 #: minigalaxy/ui/download_list.py:99
 msgid "Unknown error"
-msgstr ""
+msgstr "Okänt fel"
 
 #: minigalaxy/ui/data/gametilelist.ui:66 minigalaxy/ui/data/gametile.ui:45
 msgid "Update"
@@ -737,15 +735,15 @@ msgstr "Uppdatera"
 
 #: minigalaxy/ui/library_entry.py:722
 msgid "Updating…"
-msgstr "Uppdaterar…"
+msgstr "Uppdaterar …"
 
 #: minigalaxy/ui/data/properties.ui:188
 msgid "Use GameMode:"
-msgstr ""
+msgstr "Använd GameMode:"
 
 #: minigalaxy/ui/data/properties.ui:215
 msgid "Use MangoHud:"
-msgstr ""
+msgstr "Använd MangoHud:"
 
 #. Has to end with ": "
 #: minigalaxy/ui/data/preferences.ui:269
@@ -755,11 +753,11 @@ msgstr "Använd mörkt tema: "
 
 #: minigalaxy/ui/data/properties.ui:242
 msgid "Variable flags:"
-msgstr "Variabelflaggor:"
+msgstr "Miljövariabler:"
 
 #: minigalaxy/ui/library_entry.py:726
 msgid "Verifying…"
-msgstr ""
+msgstr "Verifierar …"
 
 #: minigalaxy/ui/information.py:144
 msgid "Version"
@@ -769,94 +767,93 @@ msgstr "Version"
 #: minigalaxy/ui/data/preferences.ui:214
 msgctxt "view"
 msgid "View: "
-msgstr ""
+msgstr "Vy: "
 
 #: minigalaxy/ui/data/preferences.ui:252
 msgctxt "stay_logged_in_tooltip"
 msgid "When disabled you'll be asked to log in each time Minigalaxy is started"
 msgstr ""
-"När detta är avstängt kommer du bli frågad att logga in varje gång "
-"Minigalaxy startas"
+"Om alternativet är avstängt måste du logga in varje gång du startar "
+"Minigalaxy."
 
 #: minigalaxy/ui/data/preferences.ui:266
 msgctxt "use_dark_theme_tooltip"
 msgid "Whether Minigalaxy should use dark theme or not"
-msgstr "Om Minigalaxy ska använda mörkt tema eller inte"
+msgstr "Välj om Minigalaxy ska använda ett mörkt tema"
 
 #: minigalaxy/ui/data/preferences.ui:280
 msgctxt "show_hidden_games_tooltip"
 msgid "Whether hidden games are shown in the library or not"
-msgstr "Om gömda spel ska visas i biblioteket eller inte"
+msgstr "Välj om dolda spel ska visas i biblioteket"
 
 #: minigalaxy/ui/data/preferences.ui:294
 msgctxt "create_menu_shortcuts_tooltip"
 msgid "Whether shortcuts are created for newly installed games or not"
-msgstr "Om genvägar ska skapas för nyinstallerade spel eller inte"
+msgstr "Välj om menygenvägar ska skapas för nyinstallerade spel"
 
 #: minigalaxy/ui/data/preferences.ui:308
 msgid "Which platforms to show and favor when installing games"
 msgstr ""
+"Välj vilka plattformar som ska visas och vilken som ska prioriteras när du "
+"installerar spel"
 
 #: minigalaxy/ui/data/properties.ui:308
-#, fuzzy
 msgid "Wine executable:"
-msgstr "Extrahering av Wine misslyckades."
+msgstr "Körbar fil för Wine:"
 
 #: minigalaxy/installer.py:286
 msgid "Wine extraction failed."
-msgstr "Extrahering av Wine misslyckades."
+msgstr "Det gick inte att packa upp spelet med Wine."
 
 #: minigalaxy/ui/preferences.py:100
 msgid "Wine wasn't found. Windows games will be shown but not be installable."
-msgstr ""
+msgstr "Wine hittades inte. Windows-spel visas, men du kan inte installera dem."
 
 #: minigalaxy/ui/data/properties.ui:62
 msgid "Winecfg"
 msgstr "Winecfg"
 
 #: minigalaxy/installer.py:254
-#, fuzzy
 msgid "Wineprefix creation failed."
-msgstr "Extrahering av Wine misslyckades."
+msgstr "Det gick inte att skapa Wine-prefixet."
 
 #: minigalaxy/ui/data/properties.ui:90
 msgid "Winetricks"
-msgstr ""
+msgstr "Winetricks"
 
 #: minigalaxy/ui/properties.py:122
-#, fuzzy
 msgid "Winetricks wasn't found and cannot be used."
-msgstr "Wine kunde inte hittas. Visning av Windowsspel kan inte slås på."
+msgstr "Winetricks hittades inte och kan därför inte användas."
 
 #: minigalaxy/ui/information.py:138
 msgid "unknown"
-msgstr ""
+msgstr "okänd"
 
 #. game size estimate for download ui
 #: minigalaxy/ui/download_list.py:249
 msgid "{} GB"
-msgstr ""
+msgstr "{} GiB"
 
 #. game size estimate for download ui
 #: minigalaxy/ui/download_list.py:252
 msgid "{} MB"
-msgstr ""
+msgstr "{} MiB"
 
 #: minigalaxy/installer.py:219
 msgid "{} could not be unzipped."
-msgstr "{} kunde inte packas upp."
+msgstr "Det gick inte att packa upp {}."
 
 #: minigalaxy/installer.py:159
 msgid "{} failed to download."
-msgstr "{} kunde inte laddas ner."
+msgstr "Det gick inte att hämta {}."
 
 #: minigalaxy/ui/preferences.py:155
 msgid "{} isn't a usable path"
-msgstr "{} är inte en korrekt filsökväg"
+msgstr "Sökvägen {} går inte att använda"
 
 #: minigalaxy/installer.py:175
 msgid "{} was corrupted. Please download it again."
-msgstr "{} var korrupt. Försök ladda ner det igen."
+msgstr "Filen {} var skadad. Hämta den igen."
 
 #~ msgctxt "about"
 #~ msgid "About"
