@@ -218,7 +218,7 @@ msgstr ""
 
 #: minigalaxy/ui/library_entry.py:420
 msgid "Failed to install {}"
-msgstr "{} yüklenemedi:"
+msgstr "{} kurulamadı"
 
 #: minigalaxy/ui/library.py:224
 msgid "Failed to retrieve library"
@@ -353,7 +353,7 @@ msgstr "Korece"
 #: minigalaxy/ui/data/preferences.ui:186
 msgctxt "language"
 msgid "Language: "
-msgstr "Dil:  "
+msgstr "Dil: "
 
 #: minigalaxy/ui/data/chooselaunchoption.ui:33
 msgid "Launch"
@@ -409,15 +409,15 @@ msgstr "{} içinde {} yürütülebilir dosyası bulunamadı"
 
 #: minigalaxy/constants.py:16
 msgid "Norwegian"
-msgstr "Norveçce"
+msgstr "Norveççe"
 
 #: minigalaxy/constants.py:61
 msgid "Norwegian Bokmål"
-msgstr "Norveçce"
+msgstr "Norveççe (Bokmål)"
 
 #: minigalaxy/constants.py:62
 msgid "Norwegian Nynorsk"
-msgstr "Norveçce"
+msgstr "Norveççe (Nynorsk)"
 
 #: minigalaxy/ui/library_entry.py:330
 msgid ""
@@ -687,7 +687,9 @@ msgstr "Oyun kitaplığının tercih edilen görünümü"
 msgid ""
 "There was an error when trying to fetch the download link!\n"
 "{}"
-msgstr "İndirme linki alınırken bir hata oluştu! {}"
+msgstr ""
+"İndirme bağlantısı alınırken bir hata oluştu!\n"
+"{}"
 
 #: minigalaxy/ui/preferences.py:161
 msgid "There was an error while saving preferences."
