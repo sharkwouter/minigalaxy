@@ -6,6 +6,24 @@ from minigalaxy.config import Config
 from minigalaxy.paths import LOCALE_DIR
 
 TRANSLATION_DOMAIN = "minigalaxy"
+
+
+def set_locale(preferred: str) -> None:
+    """
+    Set LC_ALL to the preferred language (such as "en_US") with UTF-8, falling back to the default one.
+    A language whose locale isn't generated on the system is logged and skipped instead of raising locale.Error.
+    """
+    default = locale.getlocale()[0]
+    for candidate in dict.fromkeys([preferred, default]):
+        if not candidate:
+            continue
+        try:
+            locale.setlocale(locale.LC_ALL, (candidate, 'UTF-8'))
+            return
+        except locale.Error:
+            logging.warning("Locale %s.UTF-8 is not available on this system", candidate)
+
+
 try:
     locale.setlocale(locale.LC_ALL, '')
 except locale.Error:

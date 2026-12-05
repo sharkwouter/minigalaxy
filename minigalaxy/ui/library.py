@@ -1,5 +1,4 @@
 import json
-import locale
 import logging
 import os
 import re
@@ -13,7 +12,7 @@ from minigalaxy.download_manager import DownloadManager
 from minigalaxy.entity.state import State
 from minigalaxy.game import Game, InfoKey
 from minigalaxy.paths import CATEGORIES_FILE_PATH
-from minigalaxy.translation import _
+from minigalaxy.translation import _, set_locale
 from minigalaxy.ui.categoryfilters import CategoryFilters
 from minigalaxy.ui.gametile import GameTile
 from minigalaxy.ui.gametilelist import GameTileList
@@ -34,15 +33,7 @@ class Library(Gtk.Viewport):
         self.parent_window = parent_window
         self.config = config
 
-        current_locale = self.config.locale
-        default_locale = locale.getlocale()[0]
-        if current_locale == '':
-            locale.setlocale(locale.LC_ALL, (default_locale, 'UTF-8'))
-        else:
-            try:
-                locale.setlocale(locale.LC_ALL, (current_locale, 'UTF-8'))
-            except NameError:
-                locale.setlocale(locale.LC_ALL, (default_locale, 'UTF-8'))
+        set_locale(self.config.locale)
 
         self.api = api
         self.download_manager = download_manager

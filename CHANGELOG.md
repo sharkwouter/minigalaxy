@@ -1,4 +1,5 @@
 **1.4.3**
+- Bugfix: Minigalaxy no longer crashes at start when the chosen language's locale isn't generated, and the tests run without the en_US locale (thanks to gitaetherlumine-ai)
 - Streamline tooltips of game images and update icons (thanks to GB609)
 - Show the url and a button for certificate display in the Login window (thanks to GB609)
 - Speed up loading games from the GOG API (thanks to GB609 and sharkwouter)
