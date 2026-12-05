@@ -14,6 +14,10 @@ from minigalaxy.constants import IGNORE_GAME_IDS, Platform
 from minigalaxy.config import Config
 
 
+# Seconds to wait for the server to connect or send data. Without a timeout, a stalled connection blocks forever.
+REQUEST_TIMEOUT = 30
+
+
 class NoDownloadLinkFound(BaseException):
     pass
 
@@ -67,7 +71,7 @@ class Api:
 
     def __get_refresh_token(self, params: dict) -> str:
         request_url = "https://auth.gog.com/token"
-        response = self.session.get(request_url, params=params)
+        response = self.session.get(request_url, params=params, timeout=REQUEST_TIMEOUT)
         response_params = response.json()
         if "access_token" in response_params and "expires_in" in response_params and "refresh_token" in response_params:
             self.active_token = response_params["access_token"]
@@ -219,10 +223,10 @@ class Api:
             installers = dlc_installers
         elif dlc_id:
             response = self.get_dlc_info(game, dlc_id)
-            installers = response["downloads"]["installers"]
+            installers = self.__installers(game, response)
         else:
             response = self.get_info(game)
-            installers = response["downloads"]["installers"]
+            installers = self.__installers(game, response)
         possible_downloads = []
         for installer in installers:
             if installer["os"] == operating_system:
@@ -245,8 +249,19 @@ class Api:
         # This is just a backup, if the preferred language has been found, this part won't execute
         return download_info
 
+    @staticmethod
+    def __installers(game: Game, info: dict) -> list:
+        """An empty info means the request failed: raise the error the download code already handles."""
+        try:
+            return info["downloads"]["installers"]
+        except (KeyError, TypeError):
+            raise NoDownloadLinkFound("Error: couldn't get the downloads of {} with id {}".format(game.name, game.id))
+
     def get_real_download_link(self, url):
-        return self.__request(url)['downlink']
+        response = self.__request(url)
+        if 'downlink' not in response:
+            raise ValueError("Couldn't get the download link from GOG. Check your connection and try again.")
+        return response['downlink']
 
     def get_download_file_info(self, url):
         """
@@ -277,7 +292,7 @@ class Api:
     def __get_xml_checksum(self, url):
         result = {}
         try:
-            response = self.session.get(url)
+            response = self.session.get(url, timeout=REQUEST_TIMEOUT)
             if response.status_code == http.HTTPStatus.OK and len(response.text) > 0:
                 response_object = ET.fromstring(response.text)
                 if response_object is not None and response_object.attrib:
@@ -328,7 +343,7 @@ class Api:
             try:
                 self.session.get(url_to_check, timeout=5)
                 return True
-            except requests.exceptions.ConnectionError:
+            except requests.exceptions.RequestException:
                 return False
 
         for url in urls:
@@ -343,19 +358,19 @@ class Api:
 
     # Make a request with the active token
     def __request(self, url: str = None, params: dict = None) -> dict:
-        # Refresh the token if needed
-        if self.active_token_expiration_time < time.time():
-            logging.debug("Refreshing token")
-            refresh_token = self.config.refresh_token
-            self.config.refresh_token = self.__refresh_token(refresh_token)
-
-        # Make the request
-        headers = {
-            'Authorization': "Bearer {}".format(str(self.active_token)),
-        }
         result = {}
         try:
-            response = self.session.get(url, headers=headers, params=params)
+            # Refresh the token if needed
+            if self.active_token_expiration_time < time.time():
+                logging.debug("Refreshing token")
+                refresh_token = self.config.refresh_token
+                self.config.refresh_token = self.__refresh_token(refresh_token)
+
+            # Make the request
+            headers = {
+                'Authorization': "Bearer {}".format(str(self.active_token)),
+            }
+            response = self.session.get(url, headers=headers, params=params, timeout=REQUEST_TIMEOUT)
             logging.debug("Request %s, return code %s, response body %s", url, response.status_code, response.text)
             if response.status_code < 300:
                 result = response.json()
@@ -366,9 +381,9 @@ class Api:
     def __request_gamesdb(self, game: Game):
         request_url = "https://gamesdb.gog.com/platforms/gog/external_releases/{}".format(game.id)
         try:
-            response = self.session.get(request_url)
+            response = self.session.get(request_url, timeout=REQUEST_TIMEOUT)
             response_dict = response.json()
-        except (requests.exceptions.ConnectionError, ValueError):
+        except (requests.exceptions.RequestException, ValueError):
             logging.error("Error retrieving game info for gamesdb", exc_info=1)
             response_dict = {}
         return response_dict

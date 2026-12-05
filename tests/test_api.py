@@ -4,7 +4,7 @@ from unittest.mock import MagicMock, Mock
 import copy
 import requests
 import time
-from minigalaxy.api import Api
+from minigalaxy.api import Api, NoDownloadLinkFound, REQUEST_TIMEOUT
 from minigalaxy import Platform
 from minigalaxy.game import Game
 
@@ -280,6 +280,35 @@ class TestApiGog(TestCase):
         exp = 0
         obs = self.api.get_download_file_info("url").size
         self.assertEqual(exp, obs)
+
+    def test_get_download_info_raises_no_download_link_on_failed_request(self):
+        self.api.get_info = MagicMock()
+        self.api.get_info.return_value = {}
+        with self.assertRaises(NoDownloadLinkFound):
+            self.api.get_download_info(Game("Test Game"))
+
+    def test_get_real_download_link_raises_value_error_on_failed_request(self):
+        self.api._Api__request = MagicMock()
+        self.api._Api__request.return_value = {}
+        with self.assertRaises(ValueError):
+            self.api.get_real_download_link("url")
+
+    def test_request_sets_timeout(self):
+        self.config.username = ""
+        self.api.active_token_expiration_time = time.time() + 600
+        self.session.get().status_code = http.HTTPStatus.OK
+        self.session.get().json.return_value = {}
+        self.api.get_user_info()
+        self.assertEqual(REQUEST_TIMEOUT, self.session.get.call_args.kwargs["timeout"])
+
+    def test_request_returns_empty_dict_on_token_refresh_timeout(self):
+        self.config.username = ""
+        self.session.get.side_effect = requests.exceptions.ReadTimeout("test")
+        self.assertEqual("", self.api.get_user_info())
+
+    def test_can_connect_timeout(self):
+        self.session.get.side_effect = requests.exceptions.ReadTimeout("test")
+        self.assertFalse(self.api.can_connect())
 
     def test_get_user_info_from_api(self):
         username = "test"

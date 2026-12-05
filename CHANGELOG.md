@@ -1,4 +1,5 @@
 **1.4.3**
+- Bugfix: a stalled or failed request to the GOG API no longer blocks or crashes a download, it now shows an error (thanks to gitaetherlumine-ai)
 - Streamline tooltips of game images and update icons (thanks to GB609)
 - Show the url and a button for certificate display in the Login window (thanks to GB609)
 - Speed up loading games from the GOG API (thanks to GB609 and sharkwouter)
