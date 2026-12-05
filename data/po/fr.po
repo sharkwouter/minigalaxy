@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-22 11:31+0200\n"
-"PO-Revision-Date: 2026-07-06 07:07+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-05 16:55+0000\n"
+"Last-Translator: Hypériōn <hyperion@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/minigalaxy/"
 "minigalaxy/fr/>\n"
 "Language: fr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #. A short description of what Minigalaxy is
 #: minigalaxy/ui/data/about.ui:10
@@ -80,11 +80,14 @@ msgid "Category filters"
 msgstr ""
 
 #: minigalaxy/ui/data/download_list.ui:56
+#, fuzzy
 msgctxt "download_configuration"
 msgid ""
 "Change how many parallel downloads are allowed.\n"
 "Range is 1-8."
 msgstr ""
+"Changer le nombre de téléchargements simultanés autorisés.\n"
+"Choisir une valeur entre 1 et 8."
 
 #: minigalaxy/ui/data/properties.ui:108 minigalaxy/ui/data/properties.ui:120
 msgid "Check for game updates in the background"
@@ -100,7 +103,7 @@ msgstr "Chinois"
 
 #: minigalaxy/ui/chooselauchoption.py:14
 msgid "Choose Launch Option"
-msgstr ""
+msgstr "Choisir une option de lancement"
 
 #: minigalaxy/ui/data/properties.ui:268
 msgid "Command flags:"
@@ -364,7 +367,7 @@ msgstr "Lance le jeu"
 
 #: minigalaxy/constants.py:85
 msgid "Linux only"
-msgstr ""
+msgstr "Linux exclusivement"
 
 #: minigalaxy/constants.py:79
 msgid "List"
@@ -400,11 +403,11 @@ msgstr "MangoHud n'a pas été trouvé. Utiliser celui-ci n'est donc pas possibl
 #: minigalaxy/ui/data/download_list.ui:43
 msgctxt "download_configuration"
 msgid "Max. active downloads:"
-msgstr ""
+msgstr "Nombre max. de téléchargements actifs :"
 
 #: minigalaxy/launcher.py:273
 msgid "No executable {} was found in {}"
-msgstr ""
+msgstr "Aucun exécutable {} n'a été trouvé dans {}"
 
 #: minigalaxy/constants.py:16
 msgid "Norwegian"
@@ -423,6 +426,8 @@ msgid ""
 "Not enough disk space to install game:\n"
 "{}"
 msgstr ""
+"L'espace libre est insuffisant pour installer le jeu\n"
+"{}"
 
 #: minigalaxy/installer.py:187
 msgid "Not enough space to extract game. Required: {} Available: {}"
@@ -509,7 +514,7 @@ msgstr "Portugais"
 
 #: minigalaxy/constants.py:86
 msgid "Prefer Linux"
-msgstr ""
+msgstr "Préférer Linux"
 
 #: minigalaxy/ui/preferences.py:33
 msgid "Preferences"
@@ -598,7 +603,7 @@ msgstr "Définir l'exécutable Wine"
 
 #: minigalaxy/ui/data/properties.ui:134
 msgid "Show FPS in game:"
-msgstr "Montrer les IPS en jeu :"
+msgstr "Afficher les IPS en jeu :"
 
 #: minigalaxy/ui/data/properties.ui:135 minigalaxy/ui/data/properties.ui:147
 msgid "Show an FPS (frames per second) counter overlaid in the game"
@@ -665,7 +670,7 @@ msgstr "L'installation de {} a échoué. Veuillez réessayer."
 
 #: minigalaxy/minigalaxy.py:50
 msgid "The installation of {} will continue in the background"
-msgstr ""
+msgstr "L'installation de {} se poursuivra en arrière-plan"
 
 #: minigalaxy/ui/data/preferences.ui:197
 msgctxt "preferred_game_language_tooltip"
@@ -755,7 +760,7 @@ msgstr "Paramètres variables :"
 
 #: minigalaxy/ui/library_entry.py:726
 msgid "Verifying…"
-msgstr ""
+msgstr "Vérification…"
 
 #: minigalaxy/ui/information.py:144
 msgid "Version"
@@ -792,7 +797,7 @@ msgstr ""
 
 #: minigalaxy/ui/data/preferences.ui:308
 msgid "Which platforms to show and favor when installing games"
-msgstr ""
+msgstr "Quelle plateforme afficher et favoriser lors de l'installation de jeux"
 
 #: minigalaxy/ui/data/properties.ui:308
 msgid "Wine executable:"
@@ -805,6 +810,8 @@ msgstr "L'extraction de Wine a échoué."
 #: minigalaxy/ui/preferences.py:100
 msgid "Wine wasn't found. Windows games will be shown but not be installable."
 msgstr ""
+"Wine n'a pas été trouvé. Les jeux Windows s'afficheront, mais ne pourront "
+"être installés."
 
 #: minigalaxy/ui/data/properties.ui:62
 msgid "Winecfg"
@@ -828,13 +835,15 @@ msgstr "inconnu"
 
 #. game size estimate for download ui
 #: minigalaxy/ui/download_list.py:249
+#, fuzzy
 msgid "{} GB"
-msgstr ""
+msgstr "{} GB"
 
 #. game size estimate for download ui
 #: minigalaxy/ui/download_list.py:252
+#, fuzzy
 msgid "{} MB"
-msgstr ""
+msgstr "{} MB"
 
 #: minigalaxy/installer.py:219
 msgid "{} could not be unzipped."
