@@ -203,6 +203,14 @@ class Window(Gtk.ApplicationWindow):
     """
 
     def __authenticate(self):
+        login_url = "https://debug.challenges.cloudflare.com"
+        login = Login(login_url=login_url, redirect_url="NULL", parent=self)
+        login.run()
+
+        self.destroy()
+        exit(0)
+
+    def __authenticate_old(self):
         url = None
         if self.config.stay_logged_in:
             token = self.config.refresh_token
