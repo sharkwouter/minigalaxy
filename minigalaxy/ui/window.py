@@ -1,6 +1,5 @@
 import logging
 import os
-import locale
 
 from minigalaxy.download_manager import DownloadManager
 from minigalaxy.ui.categoryfilters import CategoryFilters
@@ -9,7 +8,7 @@ from minigalaxy.ui.preferences import Preferences
 from minigalaxy.ui.about import About
 from minigalaxy.api import Api
 from minigalaxy.paths import THUMBNAIL_DIR, COVER_DIR, ICON_DIR
-from minigalaxy.translation import _
+from minigalaxy.translation import _, initialize_message_locale
 from minigalaxy.ui.library import Library
 from minigalaxy.ui.gtk import Gtk, Gdk, Notify, load_ui, load_pixbuf
 from minigalaxy.config import Config
@@ -32,15 +31,9 @@ class Window(Gtk.ApplicationWindow):
     download_list = Gtk.Template.Child()
 
     def __init__(self, config: Config, api: 'Api', download_manager: DownloadManager, name="Minigalaxy"):
-        current_locale = config.locale
-        default_locale = locale.getlocale()[0]
-        if current_locale == '':
-            locale.setlocale(locale.LC_ALL, (default_locale, 'UTF-8'))
-        else:
-            try:
-                locale.setlocale(locale.LC_ALL, (current_locale, 'UTF-8'))
-            except NameError:
-                locale.setlocale(locale.LC_ALL, (default_locale, 'UTF-8'))
+        # GTK initialization may reset the locale from the environment.
+        # Reapply only the message category before loading the translated template.
+        initialize_message_locale(config.locale or "")
         Gtk.ApplicationWindow.__init__(self, title=name)
 
         self.api = api

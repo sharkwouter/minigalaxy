@@ -1,3 +1,4 @@
+import locale
 import sys
 from unittest import TestCase
 from unittest.mock import MagicMock, patch
@@ -63,6 +64,19 @@ class TestWindow(TestCase):
         exp = True
         obs = test_window.offline
         self.assertEqual(exp, obs)
+
+    def test_window_reapplies_only_message_locale(self):
+        # GTK can reset LC_ALL during initialization; the window must not
+        # reintroduce the user's character locale as the UI language.
+        for language, expected in [("", ""), ("de_DE", ("de_DE", "UTF-8"))]:
+            with self.subTest(language=language), patch("locale.setlocale") as setlocale_mock, \
+                    patch("minigalaxy.translation._system_language_preference", None), \
+                    patch("minigalaxy.translation._language_override_active", False):
+                config = MagicMock()
+                config.locale = language
+                config.keep_window_maximized = False
+                Window(api=MagicMock(), config=config, download_manager=MagicMock())
+                setlocale_mock.assert_called_once_with(locale.LC_MESSAGES, expected)
 
 
 del sys.modules['gi']
