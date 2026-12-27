@@ -1,4 +1,5 @@
 **1.4.3**
+- Fix Minigalaxy language settings: Override in Minigalaxy or follow system (LC_MESSAGES, LC_ALL, LANG, LANGUAGE) (thanks to GB609)
 - Freshly installed games will now correctly re-sort into the list of installed games (thanks to GB609)
 - Streamline tooltips of game images and update icons (thanks to GB609)
 - Show the url and a button for certificate display in the Login window (thanks to GB609)

@@ -72,6 +72,7 @@
               <object class="GtkComboBox" id="combobox_language">
                 <property name="visible">True</property>
                 <property name="can-focus">False</property>
+                <property name="tooltip-text" translatable="yes" comments="This is the tooltip for the language selection list in preferences.">Minigalaxy must be restarted to fully apply a change in language.</property>
                 <property name="valign">center</property>
               </object>
               <packing>

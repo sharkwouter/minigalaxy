@@ -1,13 +1,12 @@
 import logging
 import os
-import locale
 import shutil
 
 from minigalaxy import Platform
 from minigalaxy.config import Config
 from minigalaxy.constants import PLATFORM_MODE, SUPPORTED_DOWNLOAD_LANGUAGES, SUPPORTED_LOCALES, VIEWS
 from minigalaxy.download_manager import DownloadManager
-from minigalaxy.translation import _
+from minigalaxy.translation import _, init_translation
 from minigalaxy.ui.gtk import Gtk, load_ui
 from minigalaxy.ui.widget_utils import get_combo_value, populate_combobox
 
@@ -54,13 +53,7 @@ class Preferences(Gtk.Dialog):
         )
 
     def __set_locale_list(self) -> None:
-        # Set the active option
-        current_locale = self.config.locale
-        default_locale = locale.getlocale()
-        if current_locale is None:
-            locale.setlocale(locale.LC_ALL, default_locale)
-
-        populate_combobox(self.combobox_program_language, SUPPORTED_LOCALES, current_locale)
+        populate_combobox(self.combobox_program_language, SUPPORTED_LOCALES, self.config.locale)
 
     def __set_language_list(self) -> None:
         populate_combobox(self.combobox_language, SUPPORTED_DOWNLOAD_LANGUAGES, self.config.lang)
@@ -69,14 +62,8 @@ class Preferences(Gtk.Dialog):
         populate_combobox(self.combobox_view, VIEWS, self.config.view)
 
     def __apply_locale_choice(self) -> None:
-        locale_choice = get_combo_value(self.combobox_program_language)
-        if locale_choice == '' or not locale_choice:
-            locale_choice = locale.getlocale()[0]
-
-        try:
-            locale.setlocale(locale.LC_ALL, (locale_choice, 'UTF-8'))
-            self.config.locale = locale_choice
-        except locale.Error:
+        self.config.locale = get_combo_value(self.combobox_program_language)
+        if not init_translation(self.config.locale):
             self.parent.show_error(_("Failed to change program language. Make sure locale is generated on your system."))
 
     def __apply_view_choice(self) -> None:
