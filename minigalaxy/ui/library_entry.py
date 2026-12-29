@@ -378,6 +378,7 @@ class LibraryEntry:
                                             .format(self.game.name), "dialog-information")
             popup.show()
             self.__check_for_dlc(self.api.get_info(self.game))
+            GLib.idle_add(self.__ui_notify_state)
 
         self._install(inventory=inventory, on_success=on_success)
 
@@ -640,6 +641,14 @@ class LibraryEntry:
 
     '''----- STATE HANDLING -----'''
 
+    def __flowbox_child(self):
+        """Get the FlowBoxChild instance which is the parent of this game"""
+        return self.get_ancestor(Gtk.FlowBoxChild)
+
+    def __ui_notify_state(self):
+        """Use the FlowBoxChild.changed() event to tell Library that the sort order for this game has changed."""
+        self.__flowbox_child().changed()
+
     def set_progress(self, percentage: int):
         if self.current_state in [State.QUEUED, State.INSTALLED]:
             self.update_to_state(State.DOWNLOADING)
@@ -661,6 +670,7 @@ class LibraryEntry:
             self.update_to_state(State.INSTALLABLE)
         else:
             self.update_to_state(State.DOWNLOADABLE)
+        GLib.idle_add(self.__ui_notify_state)
 
     def set_main_button(self, clickable, label=None, tooltip=None):
         self.button.set_sensitive(clickable)
