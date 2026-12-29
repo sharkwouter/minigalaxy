@@ -51,19 +51,8 @@ class Library(Gtk.Viewport):
         self.offline = False
         self.games = []
         self.owned_products_ids = []
-        self._queue = []
         self.category_filters = []
         self.configure_library_sort()
-
-    def _debounce(self, thunk):
-        if thunk not in self._queue:
-            self._queue.append(thunk)
-            GLib.idle_add(self._run_queue)
-
-    def _run_queue(self):
-        queue, self._queue = self._queue, []
-        for thunk in queue:
-            GLib.idle_add(thunk)
 
     def reset(self):
         self.games = []
