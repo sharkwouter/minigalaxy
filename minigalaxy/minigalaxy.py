@@ -98,17 +98,23 @@ def main():
 
     # Import the gi module after parsing arguments
     import signal
+    from minigalaxy.config import Config
+    config = Config()
+
+    # set up localization
+    from minigalaxy.translation import init_translation
+    init_translation(config.locale)
+
     from minigalaxy import installer
     from minigalaxy.ui.gtk import Gtk
     from minigalaxy.ui import Window
-    from minigalaxy.config import Config
     from minigalaxy.api import Api
     from minigalaxy.download_manager import DownloadManager
     from minigalaxy.css import load_css
 
     # Start the application
     load_css()
-    config = Config()
+
     session = requests.Session()
     session.headers.update({'User-Agent': 'Minigalaxy/{} (Linux {})'.format(VERSION, platform.machine())})
     api = Api(config, session)
